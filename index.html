@@ -144,7 +144,7 @@ function spawnTarget() {
     updateHud();
   });
 
-  const nextIn = Math.max(280, 780 - 480 * t) * (0.7 + Math.random() * 0.6);
+  const nextIn = Math.max(430, 980 - 520 * t) * (0.7 + Math.random() * 0.6);
   spawnTimer = setTimeout(spawnTarget, nextIn);
 }
 
@@ -174,10 +174,10 @@ function tick() {
 }
 
 function rank(s) {
-  if (s >= 1400) return '🏆 Skyline Legend';
-  if (s >= 1000) return '🥇 Cloud Nine Pro';
-  if (s >= 700)  return '🥈 Rooftop Runner';
-  if (s >= 400)  return '🥉 Street Sprinter';
+  if (s >= 6000) return '🏆 Skyline Legend';
+  if (s >= 4500) return '🥇 Cloud Nine Pro';
+  if (s >= 3000)  return '🥈 Rooftop Runner';
+  if (s >= 1500)  return '🥉 Street Sprinter';
   return '🌱 Rookie Climber';
 }
 
